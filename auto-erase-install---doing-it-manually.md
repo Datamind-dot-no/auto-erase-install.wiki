@@ -4,8 +4,7 @@ This is what it looks like for a (test) user to install auto-erase-install to er
 Download the latest installer pkg from the releases at [[https://github.com/Datamind-dot-no/auto-erase-install/releases]]
 [[images/auto-erase-install_running-manually/Screenshot 2021-03-17 at 14.09.52.png|Screenshot 2021-03-17 at 14.09.52.png]]
 ***
-right-click (or control-click) the downloaded installer package, and choose Open
-[[/images/auto-erase-install_running-manually/Screenshot 2021-03-17 at 14.12.42.png|Screenshot 2021-03-17 at 14.12.42.png]]
+Double-click the downloaded installer
 ***
 follow the Installer wizard steps, when done the Auto Erase Install window pops up
 [[/images/auto-erase-install_running-manually/Screenshot 2021-03-17 at 14.15.52.png|Screenshot 2021-03-17 at 14.15.52.png]]
